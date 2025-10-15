@@ -25,3 +25,6 @@ git init
 
 # Move the code to staging area
 git add backend/ frontend/
+
+# to move the code from staging to commit area where version one gets created
+git commit -m "v1"

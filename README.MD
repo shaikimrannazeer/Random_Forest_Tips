@@ -30,3 +30,5 @@ git add backend/ frontend/
 git commit -m "v1"
 
 # I am modifing the ciode
+
+#git status to check what all files are present in stageing area
